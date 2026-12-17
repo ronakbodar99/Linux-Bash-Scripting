@@ -21,7 +21,6 @@
 - while_loop.sh
 - functions.sh
 - error_handling.sh
-- cron_test.sh
 - log_rotate.sh
 - backup.sh
 
